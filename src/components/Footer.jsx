@@ -1,0 +1,51 @@
+import { FaReact } from "react-icons/fa";
+import { RiTailwindCssFill } from "react-icons/ri";
+import { FaPhoneAlt } from "react-icons/fa";
+
+const footerLinks = ["Home", "Skills", "Projects", "Contact"];
+const Footer = () => {
+  return (
+    <>
+      <section id="footer" className="w-full ">
+        <div className="max-w-6xl mx-auto px-4 py-6 ">
+          <div className="grid grid-cols-1">
+            <div>
+              <h3 className="font-bold mb-2">Quick Links</h3>
+              <ul>
+                {footerLinks.map((footerLinks) => (
+                  <li>
+                    <a href="#" className="footer-links">
+                      {footerLinks}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="mt-6">
+              <h3 className="font-bold">Contacts</h3>
+              <div className="flex gap-4 mt-2">
+                <FaPhoneAlt />
+                <div>
+                  <p className="footer-links">076 6218578</p>
+                  <p className="footer-links">076 6218578</p>
+                  <p className="footer-links">076 6218578</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="flex items-center gap-3 mt-6">
+            <p className="footer-links text-green-400">Made with</p>
+            <FaReact size={30} />
+            <RiTailwindCssFill size={30} />
+          </div>
+          <div>
+            <p className="footer-links pt-8 text-center">
+              © 2026 LP Technologies. All rights reserved.
+            </p>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+};
+export default Footer;

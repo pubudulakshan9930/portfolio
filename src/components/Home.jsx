@@ -1,0 +1,70 @@
+import personImage from "../assets/person-image.jpg";
+import { FaFacebookF } from "react-icons/fa";
+import { FaGithub } from "react-icons/fa";
+import { FaLinkedin } from "react-icons/fa";
+
+function Home() {
+  return (
+    <>
+      <section id="home" className="bg-gray-950 pt-25 md:pt-30">
+        <div className="px-3 max-w-6xl mx-auto">
+          <div className=" grid  min-h-screen grid-cols-1 md:grid-cols-2 md:gap-1">
+            <div className="border-none">
+              <h1 className=" text-5xl leading-14">
+                The Journey From{" "}
+                <span className="whitespace-nowrap">"Hello World"</span> to
+                <br />
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-500 to-green-200">
+                  Production
+                </span>
+              </h1>
+              <p className="text-lg p-name mt-3">This is Pubudu Lakshan...</p>
+
+              <div className="mt-1 flex items-center justify-start gap-3">
+                <h1 className="text-transparent bg-clip-text bg-gradient-to-r from-green-500 to-green-200">
+                  Follow Me on
+                </h1>
+                <div className="flex items-center justify-between gap-5">
+                  <a href="#">
+                    <FaFacebookF />
+                  </a>
+                  <a href="#">
+                    <FaGithub />
+                  </a>
+                  <a href="#">
+                    <FaLinkedin />
+                  </a>
+                </div>
+              </div>
+
+              <p className="mt-11 text-lg leading-6 pb-5 md:text-1xl md:font-light">
+                Transforming the food service industry demands agility,
+                innovation and purpose, this is core to who we are and how we
+                operate. We started our journey as enablers of innovation, later
+                shifting to product innovation for the restaurant industry.
+                Embracing change, we evolved into a dedicated product company.
+              </p>
+
+              <div>
+                <button className="bg-sky-400 rounded-full px-3 py-1">
+                  Download CV
+                </button>
+              </div>
+            </div>
+
+            <div className=" flex justify-center border-none mt-5">
+              {/* <h1>Hello</h1> */}
+              <img
+                src={personImage}
+                alt="person-image"
+                className="w-full rounded-sm object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
+
+export default Home;
