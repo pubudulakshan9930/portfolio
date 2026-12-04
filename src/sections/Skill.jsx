@@ -12,7 +12,7 @@ const Skills = () => {
   ];
   return (
     <>
-      <section id="skills" className="w-full bg-slate-950 py-10">
+      <section id="skills" className="w-full bg-slate-950 py-12">
         <div className="max-w-6xl mx-auto px-4">
           <h1 className="technologies-font text-center text-transparent bg-clip-text bg-gradient-to-r from-green-500 to-green-200">
             Technologies I Worked

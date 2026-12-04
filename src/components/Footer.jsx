@@ -2,7 +2,12 @@ import { FaReact } from "react-icons/fa";
 import { RiTailwindCssFill } from "react-icons/ri";
 import { FaPhoneAlt } from "react-icons/fa";
 
-const footerLinks = ["Home", "Skills", "Projects", "Contact"];
+const footerLinks = [
+  { label: "Home", href: "#home" },
+  { label: "About", href: "#about" },
+  { label: "Projects", href: "#projects" },
+  { label: "Skills", href: "#skills" },
+];
 const Footer = () => {
   return (
     <>
@@ -14,8 +19,12 @@ const Footer = () => {
               <ul>
                 {footerLinks.map((footerLinks) => (
                   <li>
-                    <a href="#" className="footer-links">
-                      {footerLinks}
+                    <a
+                      href={footerLinks.href}
+                      key={footerLinks.label}
+                      className="footer-links"
+                    >
+                      {footerLinks.label}
                     </a>
                   </li>
                 ))}
