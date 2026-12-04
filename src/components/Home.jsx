@@ -28,10 +28,10 @@ function Home() {
                   <a href="#">
                     <FaFacebookF />
                   </a>
-                  <a href="#">
+                  <a href="https://github.com/pubudulakshan9930">
                     <FaGithub />
                   </a>
-                  <a href="#">
+                  <a href="www.linkedin.com/in/pubudu-lakshan-501064258">
                     <FaLinkedin />
                   </a>
                 </div>
@@ -53,7 +53,6 @@ function Home() {
             </div>
 
             <div className=" flex justify-center border-none mt-5">
-              {/* <h1>Hello</h1> */}
               <img
                 src={myImage}
                 alt="person-image"
