@@ -22,7 +22,7 @@ const Footer = () => {
                     <a
                       href={footerLinks.href}
                       key={footerLinks.label}
-                      className="footer-links"
+                      className="footer-links inline-block transition-all duration-200 hover:translate-x-1 hover:text-green-400 focus-visible:translate-x-1 focus-visible:text-green-400 focus-visible:underline"
                     >
                       {footerLinks.label}
                     </a>
@@ -48,7 +48,8 @@ const Footer = () => {
           </div>
           <div>
             <p className="footer-links pt-8 text-center">
-              © 2026 LP Technologies. All rights reserved.
+              © {new Date().getFullYear()} PLC Technologies. All rights
+              reserved.
             </p>
           </div>
         </div>

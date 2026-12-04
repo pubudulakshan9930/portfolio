@@ -31,18 +31,18 @@ function Home() {
                   <a href="https://github.com/pubudulakshan9930">
                     <FaGithub />
                   </a>
-                  <a href="www.linkedin.com/in/pubudu-lakshan-501064258">
+                  <a href="https://www.linkedin.com/in/pubudu-lakshan-501064258/">
                     <FaLinkedin />
                   </a>
                 </div>
               </div>
 
-              <p className="mt-11 text-lg leading-6 pb-5 md:text-1xl font-normal">
-                I'm an Applied Information Technology undergraduate passionate
-                about software engineering and building meaningful digital
-                solutions. I enjoy exploring modern technologies, solving
-                real-world problems, and continuously improving my skills to
-                create reliable, scalable, and user-friendly applications.
+              <p className="mt-11 text-lg leading-6 pb-5 md:text-1xl font-light">
+                I'm an Applied Information Technology graduate passionate about
+                software engineering and building meaningful digital solutions.
+                I enjoy exploring modern technologies, solving real-world
+                problems, and continuously improving my skills to create
+                reliable, scalable, and user-friendly applications.
               </p>
 
               <div>

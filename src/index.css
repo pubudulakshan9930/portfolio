@@ -8,7 +8,7 @@ html {
 body {
   font-family: "Roboto", sans-serif;
   color: white;
-  @apply bg-slate-900;
+  background: black;
 }
 #progress {
   position: fixed;
@@ -61,16 +61,6 @@ body {
   padding-right: 2rem;
 }
 
-/* #project-card img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-} */
-
-/* Pause animation when hovering */
-/* .marquee-container:hover .marquee-track {
-  animation-play-state: paused;
-} */
 .appear {
   animation: appear 1s ease forwards;
 }

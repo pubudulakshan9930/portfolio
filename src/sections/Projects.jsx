@@ -4,7 +4,7 @@ import projects from "../data/projects";
 const Projects = () => {
   return (
     <>
-      <section id="projects" className="w-full bg-slate-900 mt-6">
+      <section id="projects" className="w-full bg-tranparent mt-6">
         <div
           id="project-card-container"
           className="grid grid-cols-1 gap-3 md:grid-cols-3 max-w-6xl mx-auto px-4 "

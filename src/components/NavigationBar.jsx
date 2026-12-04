@@ -1,11 +1,9 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 
 function NavBar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
-  const mobileNavigation = useRef(null);
-
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 30);
@@ -91,34 +89,35 @@ function NavBar() {
         </nav>
         {/* Mobile Menu */}
 
-        {isMobileMenuOpen && (
-          <div
-            id="mobile-navigation"
-            // ref={mobileMenuRef}
-            inert={!isMobileMenuOpen}
-            aria-hidden={!isMobileMenuOpen}
-            className="md:hidden overflow-hidden"
-          >
-            <div className="mx-auto flex flex-col max-w-6xl  justify-around gap-2 bg-transparent backdrop-blur-lg px-4 my-1 pb-3">
-              {navLinks.map((link) => (
-                <a
-                  href={link.href}
-                  key={link.href}
-                  className=" font-bold py-2 w-full border-b border-white/20"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                >
-                  {link.label}
-                </a>
-              ))}
+        <div
+          id="mobile-navigation"
+          inert={!isMobileMenuOpen}
+          aria-hidden={!isMobileMenuOpen}
+          className={`md:hidden overflow-hidden transition-[max-height,opacity,transform] duration-300 ease-in-out motion-reduce:transition-none ${
+            isMobileMenuOpen
+              ? "max-h-96 translate-y-0 opacity-100"
+              : "max-h-0 -translate-y-2 opacity-0"
+          }`}
+        >
+          <div className="mx-auto flex flex-col max-w-6xl justify-around gap-2 bg-transparent backdrop-blur-lg px-4 my-1 pb-3">
+            {navLinks.map((link) => (
               <a
-                className="bg-cyan-500 block  w-ful p-1 text-white rounded-md text-center mr-2 ml-2"
+                href={link.href}
+                key={link.href}
+                className="font-bold py-2 w-full border-b border-white/20"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
-                Contact Me
+                {link.label}
               </a>
-            </div>
+            ))}
+            <a
+              className="bg-cyan-500 block w-ful p-1 text-white rounded-md text-center mr-2 ml-2"
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
+              Contact Me
+            </a>
           </div>
-        )}
+        </div>
       </header>
     </>
   );
