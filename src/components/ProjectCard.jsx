@@ -1,5 +1,3 @@
-import image from "../assets/person-image.jpg";
-
 const ProjectCard = ({ project }) => {
   return (
     <>
