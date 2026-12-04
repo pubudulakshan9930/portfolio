@@ -25,7 +25,7 @@ function Home() {
                   Follow Me on
                 </h1>
                 <div className="flex items-center justify-between gap-5">
-                  <a href="#">
+                  <a href="https://www.linkedin.com/in/pubudu-lakshan-501064258/">
                     <FaFacebookF />
                   </a>
                   <a href="https://github.com/pubudulakshan9930">
