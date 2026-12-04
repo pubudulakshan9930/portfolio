@@ -1,4 +1,4 @@
-import personImage from "../assets/person-image.jpg";
+import myImage from "../assets/myImage.jpg";
 import { FaFacebookF } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa";
 import { FaLinkedin } from "react-icons/fa";
@@ -37,12 +37,12 @@ function Home() {
                 </div>
               </div>
 
-              <p className="mt-11 text-lg leading-6 pb-5 md:text-1xl md:font-light">
-                Transforming the food service industry demands agility,
-                innovation and purpose, this is core to who we are and how we
-                operate. We started our journey as enablers of innovation, later
-                shifting to product innovation for the restaurant industry.
-                Embracing change, we evolved into a dedicated product company.
+              <p className="mt-11 text-lg leading-6 pb-5 md:text-1xl font-normal">
+                I'm an Applied Information Technology undergraduate passionate
+                about software engineering and building meaningful digital
+                solutions. I enjoy exploring modern technologies, solving
+                real-world problems, and continuously improving my skills to
+                create reliable, scalable, and user-friendly applications.
               </p>
 
               <div>
@@ -55,7 +55,7 @@ function Home() {
             <div className=" flex justify-center border-none mt-5">
               {/* <h1>Hello</h1> */}
               <img
-                src={personImage}
+                src={myImage}
                 alt="person-image"
                 className="w-full rounded-sm object-cover"
               />

@@ -27,8 +27,7 @@ const Footer = () => {
                 <FaPhoneAlt />
                 <div>
                   <p className="footer-links">076 6218578</p>
-                  <p className="footer-links">076 6218578</p>
-                  <p className="footer-links">076 6218578</p>
+                  <p className="footer-links">071 5436047</p>
                 </div>
               </div>
             </div>
