@@ -11,8 +11,8 @@ const footerLinks = [
 const Footer = () => {
   return (
     <>
-      <section id="footer" className="w-full ">
-        <div className="max-w-6xl mx-auto px-4 py-6 ">
+      <section id="footer" className="w-full px-4 py-6">
+        <div className="max-w-6xl mx-auto  ">
           <div className="grid grid-cols-1">
             <div>
               <h3 className="font-bold mb-2">Quick Links</h3>

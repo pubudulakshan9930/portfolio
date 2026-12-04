@@ -1,14 +1,12 @@
 @import "tailwindcss";
-/* * {
-  box-sizing: border-box;
-} */
+
 html {
   scroll-behavior: smooth;
 }
 body {
   font-family: "Roboto", sans-serif;
   color: white;
-  background: black;
+  @apply bg-gray-950;
 }
 #progress {
   position: fixed;
@@ -24,7 +22,7 @@ body {
 }
 .technologies-font {
   font-size: 20px;
-  font-weight: normal;
+  font-weight: bold;
 }
 .project-tech-font {
   font-size: 12px;
