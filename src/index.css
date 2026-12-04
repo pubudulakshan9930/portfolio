@@ -6,7 +6,7 @@ html {
 body {
   font-family: "Roboto", sans-serif;
   color: white;
-  @apply bg-grey-950;
+  @apply bg-gray-950;
 }
 #progress {
   position: fixed;
