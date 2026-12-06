@@ -5,7 +5,7 @@ const Projects = () => {
   return (
     <>
       <section id="projects" className="w-full bg-tranparent mt-6">
-        <h1 className="text-2xl font-bold text-center mb-10 text-transparent bg-clip-text bg-gradient-to-r from-green-500 to-green-200">
+        <h1 className="technologies-font text-center mb-10 text-transparent bg-clip-text bg-gradient-to-r from-green-500 to-green-200">
           Projects
         </h1>
         <div
