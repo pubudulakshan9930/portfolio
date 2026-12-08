@@ -47,7 +47,12 @@ function Home() {
 
               <div>
                 <button className="bg-sky-400 rounded-full px-3 py-1">
-                  Download CV
+                  <a
+                    href="/public/lakshan_resume.pdf"
+                    download="lakshan_resume"
+                  >
+                    Download CV
+                  </a>
                 </button>
               </div>
             </div>

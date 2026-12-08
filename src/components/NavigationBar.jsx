@@ -52,7 +52,7 @@ function NavBar() {
           {/* Desktop Nav */}
           <div
             id="desktop-navigation"
-            className=" hidden md:flex py-1 px-3 border-2 rounded-full "
+            className="hidden md:flex py-1 px-3 rounded-full border border-white/20 bg-white/10 backdrop-blur-md shadow-lg transition-colors duration-300 hover:bg-white/15"
           >
             <div className="flex items-center gap-6">
               {navLinks.map((link) => (

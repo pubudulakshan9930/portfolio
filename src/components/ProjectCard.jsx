@@ -18,8 +18,10 @@ const ProjectCard = ({ project }) => {
           </div>
           <div className="p-3 ">
             <div id="project-description">
-              <h1 className="text-2xl font-semibold mb-2">{project.title}</h1>
-              <p>{project.description}</p>
+              <h1 className="text-xl md:text-2xl font-semibold mb-2">
+                {project.title}
+              </h1>
+              <p className="text-sm md:text-base">{project.description}</p>
             </div>
             <div
               id="technology-stack"
@@ -28,7 +30,7 @@ const ProjectCard = ({ project }) => {
               {project.technologies.map((technology) => (
                 <span
                   key={technology}
-                  className="px-1 py-1 bg-sky-400 rounded-md project-tech-font"
+                  className="px-1 py-1 bg-sky-400 rounded-md text-xs md:text-sm"
                 >
                   {technology}
                 </span>
