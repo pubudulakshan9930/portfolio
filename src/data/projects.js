@@ -1,3 +1,5 @@
+import portfolioImage from "../assets/portfolio.png";
+
 const projects = [
   {
     id: 1,
@@ -14,8 +16,8 @@ const projects = [
       "text.lk",
       "Axios",
     ],
-    image: "./public/sureki.png",
-    imageUrl: "../assets/person-image.jpg",
+    image: "/sureki.png",
+    imageUrl: "../assets/sureki.png",
     projectUrl: "",
   },
   {
@@ -41,8 +43,8 @@ const projects = [
       "CSS3",
       "Axios",
     ],
-    image: "https://unsplash.com/photos/yGQmjh2uOTg/download?force=true",
-    imageUrl: "../assets/person-image.jpg",
+    image: portfolioImage,
+    imageUrl: "../assets/portfolio.png",
     projectUrl: "",
   },
 ];
