@@ -5,6 +5,7 @@ import Home from "./components/Home";
 import Skills from "./sections/Skill";
 import Education from "./sections/Education";
 import Projects from "./sections/Projects";
+import Contact from "./sections/Contact";
 import Footer from "./components/Footer";
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
       <Home />
       <Skills />
       <Projects />
+      <Contact />
       <Footer />
     </>
   );

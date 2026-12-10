@@ -1,7 +1,7 @@
 const projects = [
   {
     id: 1,
-    title: "AI Powered School Management Application",
+    title: "School Management Application - AI Chatbot Integration",
     description:
       " Sureki is a comprehensive school management system that leverages AI to streamline administrative tasks, enhance communication, and improve overall efficiency in educational institutions.",
     technologies: [
@@ -14,7 +14,7 @@ const projects = [
       "text.lk",
       "Axios",
     ],
-    image: "https://unsplash.com/photos/yGQmjh2uOTg/download?force=true",
+    image: "./public/sureki.png",
     imageUrl: "../assets/person-image.jpg",
     projectUrl: "",
   },

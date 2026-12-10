@@ -111,6 +111,7 @@ function NavBar() {
               </a>
             ))}
             <a
+              href="#contact"
               className="bg-cyan-500 block w-ful p-1 text-white rounded-md text-center mr-2 ml-2"
               onClick={() => setIsMobileMenuOpen(false)}
             >
