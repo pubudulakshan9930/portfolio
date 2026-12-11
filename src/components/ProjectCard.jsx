@@ -25,7 +25,7 @@ const ProjectCard = ({ project }) => {
             </div>
             <div
               id="technology-stack"
-              className="flex flex-wrap gap-2 items-center mt-2"
+              className="flex flex-wrap gap-2 items-center py-4"
             >
               {project.technologies.map((technology) => (
                 <span
